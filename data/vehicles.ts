@@ -37,7 +37,7 @@ export const vehicles: Record<string, Vehicle> = {
     pageTitle: 'Аренда автовышки-платформы 13м',
     price: {
       halfShift: 7000,
-      fullShift: 22000,
+      fullShift: 20000,
       delivery: 65,
     },
     image: 'awp-13m/01.jpg',
@@ -160,7 +160,7 @@ export const vehicles: Record<string, Vehicle> = {
     pageTitle: 'Аренда автовышки 15м',
     price: {
       halfShift: 7000,
-      fullShift: 22000,
+      fullShift: 20000,
       delivery: 65,
     },
     image: 'awp-15m/04.jpg',
@@ -273,7 +273,7 @@ export const vehicles: Record<string, Vehicle> = {
     pageTitle: 'Аренда автовышки-платформы 16м',
     price: {
       halfShift: 8000,
-      fullShift: 22000,
+      fullShift: 20000,
       delivery: 65,
     },
     image: 'awp-16m/01_r8sual.jpg',
@@ -357,7 +357,7 @@ export const vehicles: Record<string, Vehicle> = {
     pageTitle: 'Аренда автовышки 17м',
     price: {
       halfShift: 7000,
-      fullShift: 22000,
+      fullShift: 20000,
       delivery: 65,
     },
     image: 'awp-17m/05_guz8df.jpg',
@@ -474,7 +474,7 @@ export const vehicles: Record<string, Vehicle> = {
     pageTitle: 'Аренда автовышки-платформы 21м',
     price: {
       halfShift: 11000,
-      fullShift: 24000,
+      fullShift: 22000,
       delivery: 65,
     },
     image: 'awp-21m/01_tdvujd.jpg',
@@ -663,7 +663,7 @@ export const vehicles: Record<string, Vehicle> = {
     pagePath: '/avtopark/avtovyshka-25m/',
     pageTitle: 'Аренда автовышки 25м',
     price: {
-      fullShift: 24000,
+      fullShift: 22000,
       delivery: 65,
     },
     image: 'awp-25m/06_px0ah3.jpg',
